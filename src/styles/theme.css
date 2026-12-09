@@ -1,0 +1,133 @@
+:root {
+  --bg-ivory: #F7F5F0;
+  --surface-cream: #EEECE5;
+  --surface-elevated: #FDFCF9;
+  --text-charcoal: #242622;
+  --text-muted: #5C5B55;
+  --primary-forest: #536B59;
+  --primary-forest-hover: #425747;
+  --primary-forest-ink: #FDFCF9;
+  --sage: #A8B6A0;
+  --sage-soft: rgba(168, 182, 160, 0.28);
+  --sage-ink: #384A3C;
+  --gold: #C5A36B;
+  --gold-soft: rgba(197, 163, 107, 0.24);
+  --gold-ink: #6B5124;
+  --dusty-blue: #86A8C0;
+  --blue-soft: rgba(134, 168, 192, 0.24);
+  --blue-ink: #33556D;
+  --warm-gray: #A6A49D;
+  --amber: #D9A25B;
+  --amber-soft: rgba(217, 162, 91, 0.2);
+  --amber-ink: #744D18;
+  --border-hairline: rgba(36, 38, 34, 0.11);
+  --border-strong: rgba(36, 38, 34, 0.2);
+  --shadow-subtle: 0 1px 2px rgba(36, 38, 34, 0.04), 0 8px 24px -12px rgba(36, 38, 34, 0.08);
+  --studio-font-scale: 1;
+}
+
+.dark {
+  --bg-ivory: #171916;
+  --surface-cream: #20231E;
+  --surface-elevated: #262A24;
+  --text-charcoal: #EAE7DF;
+  --text-muted: #A9A79E;
+  --primary-forest: #7FA186;
+  --primary-forest-hover: #94B59A;
+  --primary-forest-ink: #121511;
+  --sage: #7E9475;
+  --sage-soft: rgba(126, 148, 117, 0.24);
+  --sage-ink: #C9D8C3;
+  --gold: #D3B279;
+  --gold-soft: rgba(211, 178, 121, 0.22);
+  --gold-ink: #EED5A7;
+  --dusty-blue: #8CB2CC;
+  --blue-soft: rgba(140, 178, 204, 0.22);
+  --blue-ink: #C6E0F2;
+  --warm-gray: #7D7C75;
+  --amber: #E0AE6A;
+  --amber-soft: rgba(224, 174, 106, 0.2);
+  --amber-ink: #F2CC93;
+  --border-hairline: rgba(234, 231, 223, 0.11);
+  --border-strong: rgba(234, 231, 223, 0.22);
+  --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.25), 0 10px 28px -12px rgba(0, 0, 0, 0.45);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: calc(16px * var(--studio-font-scale));
+}
+
+html.text-size-compact {
+  --studio-font-scale: 0.9375;
+}
+
+html.text-size-comfortable {
+  --studio-font-scale: 1;
+}
+
+html.text-size-large {
+  --studio-font-scale: 1.09375;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--text-charcoal);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dark body {
+  letter-spacing: 0.005em;
+}
+
+.font-serif-display {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Focus rings for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid var(--primary-forest);
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion preference and user toggle */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+html.reduce-motion {
+  scroll-behavior: auto;
+}
+
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
